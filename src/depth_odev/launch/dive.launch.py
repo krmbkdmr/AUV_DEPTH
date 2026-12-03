@@ -14,6 +14,6 @@ def generate_launch_description():
             executable='safety_node',
             name='safety_node',
             output='screen',
-            parameters=[{'warn_depth' : 25.0}]
+            parameters=[{'warn_depth' : 25.0},{'critical_depth' : 45.0}]
         ),
     ])
