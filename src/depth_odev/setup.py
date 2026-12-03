@@ -24,6 +24,8 @@ setup(
     },
     entry_points={
         'console_scripts': [
+            'depth_node = depth_odev.depth_node:main',
+            'safety_node = depth_odev.safety_node:main'
         ],
     },
 )
